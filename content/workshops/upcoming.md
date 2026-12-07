@@ -1,7 +1,7 @@
 +++
 title = "Upcoming and recent workshops and events"
 description = "Upcoming CodeRefinery workshops and other related events."
-date = 2026-03-26
+date = 2026-12-07
 +++
 
 ## Upcoming CodeRefinery workshops
@@ -9,7 +9,7 @@ date = 2026-03-26
 <!-- If you edit this section, also update the date on top of this page. This
 is important for RSS feed. -->
 
-The next CodeRefinery workshop will happen in Spring 2027.
+- The next CodeRefinery Tools Workshop will take place on March 9-11 and 16-18, 2027. Registration is now open. Find out more on the [event page](https://coderefinery.github.io/2027-03-09-workshop/).
 
 Don't want you to miss a workshop or event? The best
 way to stay informed is to join [our newsletter](@/about/newsletter.md)
