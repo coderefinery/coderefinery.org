@@ -211,6 +211,7 @@ CodeRefinery workshops as part of their work time.
       <div class="uk-width-expand">
         <div>Sabry Razick</div>
         <div>Elisa Pierfederici</div>
+        <div>Virginia Conde</div>
       </div>
     </div>
   </div>
