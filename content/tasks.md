@@ -25,11 +25,6 @@ individuals and organizations can stay informed.
 {{ div() }}
 
 
-## Our project board with all tasks
-
-- <https://github.com/orgs/coderefinery/projects/7>
-- Please reach out on chat if you would like to collaborate on some of the tasks.
-
 
 ## Good first issues if you have 1 hour
 
