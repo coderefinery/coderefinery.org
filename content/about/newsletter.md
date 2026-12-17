@@ -7,7 +7,7 @@ title = "Newsletter"
 If you would like to receive our newsletter, please subscribe here:
 <https://postit.csc.fi/sympa/subscribe/coderefinery>
 
-You can also read **past newsletters** in our [archive](https://postit.csc.fi/sympa/arc/coderefinery).
+You can also read **past newsletters** from our [blog](@/blog/_index.md)..
 
 
 ## Thanks to [CSC - IT Center for Science in Finland](https://csc.fi/en/) for hosting our mailing list
