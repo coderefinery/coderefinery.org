@@ -15,6 +15,15 @@ Don't want you to miss a workshop or event? The best
 way to stay informed is to join [our newsletter](@/about/newsletter.md)
 You can also subscribe to our [RSS feed](/atom.xml).
 
+## Partner event calendars
+
+- [CSC training calendar](https://csc.fi/en/trainings/training-calendar/)
+- [NRIS/Sigma2](https://www.sigma2.no/training-and-events)
+- [ENCCS](https://enccs.se/events) 
+- [UPPMAX](https://www.uu.se/en/centre/uppmax/study/courses-and-workshops)
+- [PDC](https://www.pdc.kth.se/training)
+
+
 
 ## Previous workshops and events
 
