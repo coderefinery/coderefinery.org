@@ -5,8 +5,74 @@
     <link rel="self" type="application/atom+xml" href="https://coderefinery.org/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://coderefinery.org"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
-    <updated>2026-12-07T00:00:00+00:00</updated>
+    <updated>2026-12-16T00:00:00+00:00</updated>
     <id>https://coderefinery.org/atom.xml</id>
+    <entry xml:lang="en">
+        <title>CodeRefinery newsletter - December 2026</title>
+        <published>2026-12-16T00:00:00+00:00</published>
+        <updated>2026-12-16T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Unknown
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://coderefinery.org/blog/2612-newsletter/"/>
+        <id>https://coderefinery.org/blog/2612-newsletter/</id>
+        
+        <content type="html" xml:base="https://coderefinery.org/blog/2612-newsletter/">&lt;p&gt;Hei,&lt;&#x2F;p&gt;
+&lt;p&gt;we have a couple of news from the CodeRefinery project to share with you:&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;coderefinery-project-continuation&quot;&gt;CodeRefinery (project) continuation&lt;&#x2F;h2&gt;
+&lt;p&gt;yes we will continue! :)
+As many of you know, CodeRefinery will lose its project status when NeIC ends at the end of 2026. We can, however, confirm that CodeRefinery will continue throughout 2027 as a project hosted by CSC – IT Center for Science. What happens beyond 2027 is still being worked out, and we are now focusing on developing a sustainable path forward.&lt;&#x2F;p&gt;
+&lt;p&gt;Over the past months, we have gathered input from the CodeRefinery team, steering group, partner organizations, and the wider community on possible directions for CodeRefinery&#x27;s future. Based on these discussions, we have established a governance group that is working on a proposal for how CodeRefinery can continue beyond 2027.&lt;&#x2F;p&gt;
+&lt;p&gt;For now this also means that we will continue as before with our spring and autumn workshop in 2027.&lt;&#x2F;p&gt;
+&lt;p&gt;Thank you to everyone who has contributed ideas, feedback, and time to these discussions so far. If you have more to share, or would like to explore the possibility of your organization or yourself joining the future, please contact support@coderefinery.org. Any hints on funding calls suitable for this kind of collaboration to continue are especially encouraged.&lt;&#x2F;p&gt;
+&lt;p&gt;Next CodeRefinery workshop in March
+—————————&lt;&#x2F;p&gt;
+&lt;p&gt;Registration is now open for the next CodeRefinery workshop, taking place March 9-11 and 16-18 2027. This hands-on online workshop introduces tools and practices that help researchers write more reproducible, collaborative, and sustainable code.&lt;&#x2F;p&gt;
+&lt;p&gt;Topics include version control with Git, collaborative software development, reproducible research, testing, documentation, and more. The workshop is aimed at researchers, PhD students, postdocs, research software engineers, and anyone who develops code for research.
+Whether you are new to these practices or looking to strengthen your existing skills, the workshop provides practical training, interactive exercises, and opportunities to learn together with participants from a wide range of scientific disciplines.&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;Learn more and register to the workshop: https:&#x2F;&#x2F;coderefinery.github.io&#x2F;2027-03-09-workshop&#x2F;&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;p&gt;Contact us via support@coderefinery.org if you would like to support the workshop (example see below).&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;bring-your-own-research-group-to-the-coderefinery-workshop&quot;&gt;Bring your own research group to the CodeRefinery workshop&lt;&#x2F;h2&gt;
+&lt;p&gt;CodeRefinery workshops are valuable for individuals, but they can have an even bigger impact when colleagues learn together. When several members of a research group, lab, or support team attend the same workshop, they gain a shared vocabulary, learn common tools and practices, and can support each other when applying new skills afterwards.&lt;&#x2F;p&gt;
+&lt;p&gt;Teams that learn together are often better able to adopt practices such as version control, code review, documentation, testing, and collaborative workflows, because multiple people understand both the tools and the reasons for using them. Discussions can continue after the workshop, making it easier to turn new ideas into everyday practice.&lt;&#x2F;p&gt;
+&lt;p&gt;Have a group of colleagues who work with code, data, or computational research? Consider bringing your own &quot;classroom&quot; to the next CodeRefinery workshop and learn together.
+See also our blog post: https:&#x2F;&#x2F;coderefinery.org&#x2F;blog&#x2F;bring-your-own-classroom&#x2F;&lt;&#x2F;p&gt;
+&lt;p&gt;Register as team lead or local host, or contact us at support@coderefinery.org if you would like to learn more.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;ambassador-community-newsletter-merge&quot;&gt;Ambassador + community newsletter merge&lt;&#x2F;h2&gt;
+&lt;p&gt;As CodeRefinery looks beyond its current project period, we are streamlining our community communications. The CodeRefinery Ambassador newsletter will be merged into the main CodeRefinery newsletter, ensuring that everyone receives the same updates, opportunities, and information about the initiative&#x27;s future.&lt;&#x2F;p&gt;
+&lt;p&gt;This also means we will phase out the regular ambassador meetings. We remain grateful for the important role ambassadors play in sharing information within their local organizations and communities, and we hope many will continue to help spread the word about workshops, events, and opportunities. Going forward, meetings will focus on specific roles, activities, or topics rather than maintaining a separate ambassador programme.&lt;&#x2F;p&gt;
+&lt;p&gt;The change will help us focus our efforts on community-wide engagement and on developing sustainable governance and coordination models for CodeRefinery&#x27;s future beyond the current project.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;new-blog-posts&quot;&gt;New Blog posts&lt;&#x2F;h2&gt;
+&lt;p&gt;CodeRefinery at NLTU Lviv
+NLTU Lviv organized and delivered their own adapted version of the CodeRefinery workshop, demonstrating how the training materials can be reused and tailored to local needs. The post highlights the value of open training materials, local ownership, and community-driven capacity building.&lt;&#x2F;p&gt;
+&lt;p&gt;FAIR Training Materials: from principles to practice
+How can existing training materials become easier to find, access, reuse, and adapt? This post describes how the CodeRefinery applied FAIR principles to its lesson materials, the practical improvements that were made, and the lessons learned along the way. It offers a concrete example of FAIRifying training resources through incremental changes.&lt;&#x2F;p&gt;
+&lt;p&gt;Visit the CodeRefinery blog (https:&#x2F;&#x2F;coderefinery.org&#x2F;blog&#x2F;) for more news, updates, and community stories. And let us know (support@coderefinery.org) if you want to share anything.&lt;&#x2F;p&gt;
+&lt;p&gt;Nordic Basic Scientific Computing Days, February 9-12, 2027
+—————————&lt;&#x2F;p&gt;
+&lt;p&gt;Do you support researchers with computing, data, software, AI, training, or research infrastructure? NoBSC is a Nordic gathering for the people who make research computing work in practice.&lt;&#x2F;p&gt;
+&lt;p&gt;Rather than focusing on technology showcases or buzzwords, NoBSC emphasizes practical discussion and experience-sharing among those working in research support, scientific computing, data services, research software, training, and infrastructure operations. It&#x27;s an opportunity to learn how other teams solve real-world challenges, exchange ideas with peers, and build professional networks across the Nordic region.&lt;&#x2F;p&gt;
+&lt;p&gt;For the CodeRefinery community, NoBSC may be particularly relevant for trainers, research software engineers, scientific computing support staff, data specialists, community managers, and others working at the intersection of people, software, data, and infrastructure.&lt;&#x2F;p&gt;
+&lt;p&gt;Learn more at the NoBSC 2027 website. https:&#x2F;&#x2F;aaltoscicomp.github.io&#x2F;NoBSC27&#x2F;&lt;&#x2F;p&gt;
+&lt;p&gt;Nordic-RSE conference
+—————————&lt;&#x2F;p&gt;
+&lt;p&gt;Do you write, maintain, teach, or support software for research? Join the Nordic Research Software Engineering Conference 2027 on 15-16 June 2027 in Delta Centre, Tartu, Estonia. The conference welcomes researchers, doctoral students, developers, trainers, data specialists, research-computing professionals, laboratory staff, and established or aspiring research software engineers.&lt;&#x2F;p&gt;
+&lt;p&gt;For the CodeRefinery community, this is a great opportunity to connect with others working on research software, reproducibility, computational methods, training, and community building across disciplines. The conference will focus on practical experience sharing, short contributions, lessons learned, tools, workflows, and discussions around research software in general. First-time participants and presenters are explicitly encouraged to attend and contribute.&lt;&#x2F;p&gt;
+&lt;p&gt;Learn more on the Nordic Research Software Engineering Conference 2027 website: https:&#x2F;&#x2F;nordic-rse.org&#x2F;nrse2027&#x2F;&lt;&#x2F;p&gt;
+&lt;hr &#x2F;&gt;
+&lt;p&gt;You are receiving this e-mail because you have signed up to the CodeRefinery newsletter, are a CodeRefinery team member or part of the ambassador mailing list.
+To unsubscribe from the newsletter, please visit https:&#x2F;&#x2F;postit.csc.fi&#x2F;sympa&#x2F;signoff&#x2F;coderefinery or contact me at support@coderefinery.org.&lt;&#x2F;p&gt;
+</content>
+        
+    </entry>
     <entry xml:lang="en">
         <title>Upcoming and recent workshops and events</title>
         <published>2026-12-07T00:00:00+00:00</published>
@@ -161,6 +227,60 @@ reads it directly.&lt;&#x2F;li&gt;
 &lt;p&gt;We thank Samantha Wittke and the CodeRefinery community for the open educational resources, encouragement and practical guidance that supported this local initiative. We also thank our university and the Department of Software Engineering for their support, and the students for their engagement and willingness to learn together.&lt;&#x2F;p&gt;
 &lt;p&gt;Our experience shows one way that &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;coderefinery.org&#x2F;lessons&#x2F;&quot;&gt;CodeRefinery&#x27;s learning materials&lt;&#x2F;a&gt; can reach students through local teaching. We hope it encourages other educators to explore how these resources could support their own learning communities.&lt;&#x2F;p&gt;
 &lt;p&gt;&lt;em&gt;Yuriy Paslavskyi — Teaching Assistant, &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;www.nltu.edu.ua&#x2F;navchalni-pidrozdily&#x2F;nni-kompiuternykh-nauk-ta-informatsiinykh-tekhnolohii&#x2F;kafedra-inzhenerii-prohramnoho-zabezpechennia&quot;&gt;Department of Software Engineering&lt;&#x2F;a&gt;, Ukrainian National Forestry University, Lviv, Ukraine.&lt;&#x2F;em&gt;&lt;&#x2F;p&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>CodeRefinery newsletter - August 2026</title>
+        <published>2026-08-17T00:00:00+00:00</published>
+        <updated>2026-08-17T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Unknown
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://coderefinery.org/blog/2608-newsletter/"/>
+        <id>https://coderefinery.org/blog/2608-newsletter/</id>
+        
+        <content type="html" xml:base="https://coderefinery.org/blog/2608-newsletter/">&lt;p&gt;Hei,&lt;&#x2F;p&gt;
+&lt;p&gt;we have a couple of news from the CodeRefinery project to share with you:&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;next-coderefinery-workshop-in-september&quot;&gt;Next CodeRefinery workshop in September&lt;&#x2F;h2&gt;
+&lt;p&gt;Our next CodeRefinery tools workshop (online) will take place September 22-24 &amp;amp; September 29 - October 1; event page and registration: https:&#x2F;&#x2F;coderefinery.github.io&#x2F;2026-09-22-workshop&#x2F;&lt;&#x2F;p&gt;
+&lt;p&gt;Some locations offer local classrooms to meetup and learn together for part
+or the whole workshop. You can find them on our event page: https:&#x2F;&#x2F;coderefinery.github.io&#x2F;2026-09-22-workshop&#x2F;#local-exercise-groups&lt;&#x2F;p&gt;
+&lt;p&gt;If you would like to help us advertise the workshop, please find some
+announcement texts to copy on our events communication page: https:&#x2F;&#x2F;coderefinery.github.io&#x2F;2026-09-22-workshop&#x2F;communication&#x2F; and a poster: https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;coderefinery&#x2F;posters&#x2F;refs&#x2F;heads&#x2F;main&#x2F;2026_autumn_workshop&#x2F;workshop_poster_autumn26_CET.png&lt;&#x2F;p&gt;
+&lt;p&gt;Contact support@coderefinery.org if you have any questions or would like to join the workshop behind the scenes.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;news-from-the-nordic-e-infrastructure-collaboration&quot;&gt;News from the Nordic e-Infrastructure Collaboration&lt;&#x2F;h2&gt;
+&lt;p&gt;CodeRefinery Townhall events in October, two sessions, same content, 1.5 hours reserved for each, everyone welcome:&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;October 6, 10 CET&lt;&#x2F;li&gt;
+&lt;li&gt;October 8, 14 CET&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;p&gt;As you may already have heard, CodeRefinery will lose its project status with NeIC at the end of 2026, because NeIC is ending. While it is not yet clear what this will mean for the CodeRefinery consortium and community in the longer term, we would like to share what we know so far and keep everyone informed as the situation develops.&lt;&#x2F;p&gt;
+&lt;p&gt;Through these townhall events, we also want to create a space for open discussion, questions, and the sharing of ideas. We warmly invite all members of the extended CodeRefinery community to join the conversation and help explore possible paths forward for the community together. No need to be a project partner or active contributor.&lt;&#x2F;p&gt;
+&lt;p&gt;Calendar invite will follow.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;coderefinery-services&quot;&gt;CodeRefinery services&lt;&#x2F;h2&gt;
+&lt;p&gt;We have been running some social media posts highlighting various offers and resources from the CodeRefinery community, from workshops, via lesson material and adjacent topics. We will soon also package these into a blogpost which can be shared further. Until then, please interact with the posts on:&lt;&#x2F;p&gt;
+&lt;p&gt;BlueSky: https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;coderefinery.org&#x2F;post&#x2F;3msdetwea4w2m
+Mastodon: https:&#x2F;&#x2F;fosstodon.org&#x2F;@coderefinery&#x2F;117042559603652452
+LinkedIn: https:&#x2F;&#x2F;www.linkedin.com&#x2F;posts&#x2F;coderefinery-research-software-development_researchsoftware-openscience-rseng-activity-7490723895931699200-mAGI
+-&amp;gt; Help us reach your colleagues who may need any of the workshops or resources. Thank you!
+Results from the international RSE survey
+The Nordic answers to the international RSE Survey 2026 offer encouraging signs for the Nordic research software community. The tools and practices at the core of CodeRefinery&#x27;s training, including Git, collaborative development, testing, and open-source software, are widely used among Nordic RSEs. At the same time, the survey highlights emerging opportunities around AI-related skills, mentoring, and broadening engagement beyond traditional STEM disciplines.&lt;&#x2F;p&gt;
+&lt;p&gt;Read the blog: https:&#x2F;&#x2F;nordic-rse.org&#x2F;blog&#x2F;rse-survey-analysis&#x2F;
+Share your thoughts: https:&#x2F;&#x2F;hackmd.io&#x2F;@nordic-rse&#x2F;rse-survey-2026
+Join the community call: 14.9 at 13 CEST at https:&#x2F;&#x2F;cscfi.zoom.us&#x2F;j&#x2F;64497863301&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;nordic-rse-conference-2027-save-the-date&quot;&gt;Nordic-RSE conference 2027 save the date&lt;&#x2F;h2&gt;
+&lt;p&gt;The Nordic Research Software Engineering community will meet again in 2027 for the Nordic-RSE conference on June 15 + 16, 2027 in Tartu, Estonia. This is a great opportunity to connect to fellow RSE enthusiasts or even present your RSE work.&lt;&#x2F;p&gt;
+&lt;p&gt;You are receiving this e-mail because you have signed up to the coderefinery newsletter.
+To unsubscribe from the newsletter, please visit https:&#x2F;&#x2F;postit.csc.fi&#x2F;sympa&#x2F;signoff&#x2F;coderefinery&lt;&#x2F;p&gt;
+&lt;p&gt;That&#x27;s all for now. Looking forward to seeing you at one of our events or on
+chat (https:&#x2F;&#x2F;coderefinery.zulipchat.com)!&lt;&#x2F;p&gt;
 </content>
         
     </entry>
@@ -770,6 +890,140 @@ or provide code examples in multiple languages. We will consider if we can add s
 &lt;h2 id=&quot;outlook&quot;&gt;Outlook&lt;&#x2F;h2&gt;
 &lt;p&gt;In this Open House session, we looked back: we shared experiences and links to already existing materials. We also preliminary identified topics of interest to the community based on previous experiences.&lt;&#x2F;p&gt;
 &lt;p&gt;For the next session, we aim to &lt;strong&gt;look into the future: What lessons are missing, where do we put them and how do we collaborate&lt;&#x2F;strong&gt; on something useful for the community to mix and match as needed. If you want to be part of this discussion, please contact support@coderefinery.org.&lt;&#x2F;p&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>CodeRefinery newsletter July 2025</title>
+        <published>2025-07-14T00:00:00+00:00</published>
+        <updated>2025-07-14T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Unknown
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://coderefinery.org/blog/2507-newsletter/"/>
+        <id>https://coderefinery.org/blog/2507-newsletter/</id>
+        
+        <content type="html" xml:base="https://coderefinery.org/blog/2507-newsletter/">&lt;p&gt;Hei,&lt;&#x2F;p&gt;
+&lt;p&gt;we have a couple of news from the CodeRefinery project to share with you:&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;next-coderefinery-workshop&quot;&gt;Next CodeRefinery workshop&lt;&#x2F;h2&gt;
+&lt;p&gt;Our next CodeRefinery tools workshop (online) will take place Sep 9-11 at
+11-15.30 CEST and Sep 17, 24, Oct 1, 8, 15, 22, 2025, 12–14.30 CEST:
+https:&#x2F;&#x2F;coderefinery.github.io&#x2F;2025-09-09-workshop&#x2F;&lt;&#x2F;p&gt;
+&lt;p&gt;Slightly new format, starting later in the day to accommodate our friends in
+Iceland and giving more time to &quot;week 2&quot; topics to bring back exercises and
+support &quot;choose your own adventure&quot;.&lt;&#x2F;p&gt;
+&lt;p&gt;Registration will open soon!&lt;&#x2F;p&gt;
+&lt;p&gt;Some locations offer local classrooms to meetup and learn together for part
+or the whole workshop. You can find them on our event page:
+https:&#x2F;&#x2F;coderefinery.github.io&#x2F;2025-09-09-workshop&#x2F;#local-exercise-groups&lt;&#x2F;p&gt;
+&lt;p&gt;If you would like to help us advertize the workshop, please find some
+announcement texts to copy on our events communication page:
+https:&#x2F;&#x2F;coderefinery.github.io&#x2F;2025-09-09-workshop&#x2F;communication&#x2F;&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;community-elected-steering-group-member&quot;&gt;Community elected steering group member&lt;&#x2F;h2&gt;
+&lt;p&gt;We are looking for volunteers to join our steering group representing the
+community. More info: https:&#x2F;&#x2F;hackmd.io&#x2F;@coderefinery&#x2F;community-elected-sg&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;coderefinery-gitlab-to-be-continued-by-deic&quot;&gt;CodeRefinery GitLab to be continued by DeIC&lt;&#x2F;h2&gt;
+&lt;p&gt;In September 2025 the CodeRefinery GitLab instance will move from being
+managed by CodeRefinery to the Danish e-Infrastructure Consortium (who
+maintain it since 2017). The GitLab instance will continue to be available
+for all researchers in the Nordics. We will soon inform about the new URL (we
+will maintain a forward for many months to come) and support address.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;we-joined-the-stars-forum&quot;&gt;We joined the STARS Forum!&lt;&#x2F;h2&gt;
+&lt;p&gt;We are now part of the Forum for Skills and Training for Research Software by
+the Research Software Alliance: https:&#x2F;&#x2F;www.researchsoft.org&#x2F;stars-forum&#x2F;&lt;&#x2F;p&gt;
+&lt;p&gt;Looking forward to getting to know and collaborating with all the awesome RSE
+training initiatives out there!&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;nordic-rse-conference&quot;&gt;Nordic-RSE conference&lt;&#x2F;h2&gt;
+&lt;p&gt;The Nordic-RSE (research software engineers) conference took place May 20-21,
+2025 in Gothenburg, Sweden.
+Many CodeRefinery community members were present there. Read the conference
+blog post: https:&#x2F;&#x2F;nordic-rse.org&#x2F;blog&#x2F;nrse-conference-report&#x2F;&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;ambassador-program&quot;&gt;Ambassador program&lt;&#x2F;h2&gt;
+&lt;p&gt;Do you like what we do and would like to help spread the word to your
+community? Join our ambassador mailing list and +- monthly meetings (next on
+Aug 25): https:&#x2F;&#x2F;coderefinery.org&#x2F;join&#x2F;individuals&#x2F;#coderefinery-ambassador&lt;&#x2F;p&gt;
+&lt;p&gt;That&#x27;s all for now. Looking forward to seeing you at one of our events or on
+chat (https:&#x2F;&#x2F;coderefinery.zulipchat.com)!&lt;&#x2F;p&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title> CodeRefinery newsletter February 2025</title>
+        <published>2025-02-28T00:00:00+00:00</published>
+        <updated>2025-02-28T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Unknown
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://coderefinery.org/blog/2502-newsletter/"/>
+        <id>https://coderefinery.org/blog/2502-newsletter/</id>
+        
+        <content type="html" xml:base="https://coderefinery.org/blog/2502-newsletter/">&lt;p&gt;Dear all,&lt;&#x2F;p&gt;
+&lt;p&gt;we have a couple of good news from the CodeRefinery project to share with you.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;phase-4-approved&quot;&gt;Phase 4 approved&lt;&#x2F;h2&gt;
+&lt;p&gt;Our proposal for phase 4 of the project (2025 - 2028) got approved a few days
+ago. We will continue to offer online workshops in the now familiar format
+(streamed lectures, exercises, bring-your-own-classroom model, co-teaching).&lt;&#x2F;p&gt;
+&lt;p&gt;We will also experiment with asynchronous learning and self-paced learning
+modules.&lt;&#x2F;p&gt;
+&lt;p&gt;Our travel budget is increased compared to previous phases, and we are looking
+forward to being able to present the project at more conferences and events
+and
+to engage with more communities and start new collaborations.&lt;&#x2F;p&gt;
+&lt;p&gt;We are also in the process of establishing a long-term support for the GitLab
+service which we operate since many years.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;social-media&quot;&gt;Social media&lt;&#x2F;h2&gt;
+&lt;p&gt;We have left X&#x2F;Twitter and are now active on Mastodon, LinkedIn, and Bluesky:&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;Mastodon: https:&#x2F;&#x2F;fosstodon.org&#x2F;@coderefinery&lt;&#x2F;li&gt;
+&lt;li&gt;LinkedIn:
+https:&#x2F;&#x2F;www.linkedin.com&#x2F;company&#x2F;coderefinery-research-software-development&lt;&#x2F;li&gt;
+&lt;li&gt;Bluesky: https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;coderefinery.org&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;h2 id=&quot;next-coderefinery-workshop&quot;&gt;Next CodeRefinery workshop&lt;&#x2F;h2&gt;
+&lt;p&gt;Our next CodeRefinery tools workshop (online) will take place March 25-27 and
+April 1-3, 2025, registration is open:
+https:&#x2F;&#x2F;coderefinery.github.io&#x2F;2025-03-25-workshop&#x2F;&lt;&#x2F;p&gt;
+&lt;p&gt;You can still join by yourself, with your own team or host your own
+classroom. Register with the respective option and we will be in contact.&lt;&#x2F;p&gt;
+&lt;p&gt;You can help us advertise with a workshop poster:
+https:&#x2F;&#x2F;github.com&#x2F;coderefinery&#x2F;posters&#x2F;tree&#x2F;main&#x2F;2025_spring_workshop&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;monthly-open-house-events&quot;&gt;Monthly Open House events&lt;&#x2F;h2&gt;
+&lt;p&gt;We have restarted our almost-monthly Open House events. In January we had an
+interesting
+discussion about how an advanced Git lesson could look like:&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;Open house on &quot;git masterclass&quot;:
+https:&#x2F;&#x2F;coderefinery.org&#x2F;blog&#x2F;open-house-git-masterclass&#x2F;
+A more in-depth blogpost will follow soon.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;p&gt;We do not have a date for the next Open House yet, but will let you know as
+soon as we do :)&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;nordic-rse-conference&quot;&gt;Nordic-RSE conference&lt;&#x2F;h2&gt;
+&lt;p&gt;The Nordic-RSE (research software engineers) conference will take place May
+20-21, 2025 in Gothenburg, Sweden.
+Many CodeRefinery community members will be present there. The registration
+and call for contributions are open:&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;https:&#x2F;&#x2F;nordic-rse.org&#x2F;nrse2025&#x2F;&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;h2 id=&quot;ambassador-program&quot;&gt;Ambassador program&lt;&#x2F;h2&gt;
+&lt;p&gt;Do you like what we do and would like to help spread the word to your
+community? Join our ambassador mailing list:
+https:&#x2F;&#x2F;coderefinery.org&#x2F;join&#x2F;individuals&#x2F;#coderefinery-ambassador&lt;&#x2F;p&gt;
+&lt;p&gt;That&#x27;s all for now. Looking forward to seeing you at one of our events and on
+chat!&lt;&#x2F;p&gt;
 </content>
         
     </entry>
@@ -1410,6 +1664,48 @@ please consider becoming a &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F
 &lt;li&gt;Different people teach different topics&lt;&#x2F;li&gt;
 &lt;li&gt;CodeRefinery answer: the big logical blocks are instructors, in-person and breakout room helpers, and Notes-questions answers.&lt;&#x2F;li&gt;
 &lt;&#x2F;ul&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>CodeRefinery short update newsletter August 2024</title>
+        <published>2024-08-29T00:00:00+00:00</published>
+        <updated>2024-08-29T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Unknown
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://coderefinery.org/blog/2408-newsletter/"/>
+        <id>https://coderefinery.org/blog/2408-newsletter/</id>
+        
+        <content type="html" xml:base="https://coderefinery.org/blog/2408-newsletter/">&lt;p&gt;dear all,&lt;&#x2F;p&gt;
+&lt;p&gt;Few updates from the CodeRefinery project:&lt;&#x2F;p&gt;
+&lt;p&gt;Our next tools workshop starts in less than two weeks:
+https:&#x2F;&#x2F;coderefinery.github.io&#x2F;2024-09-10-workshop&#x2F;&lt;&#x2F;p&gt;
+&lt;p&gt;There is still time to register as a learner&#x2F;observer or you can also host
+your own classroom or team.
+We wrote a blog post about how you can bring your own classroom:
+https:&#x2F;&#x2F;coderefinery.org&#x2F;blog&#x2F;bring-your-own-classroom&#x2F;&lt;&#x2F;p&gt;
+&lt;p&gt;If you would like to help us spread the word, you can find some example texts
+that you can
+adjust to your needs on our workshop homepage:
+https:&#x2F;&#x2F;coderefinery.github.io&#x2F;2024-09-10-workshop&#x2F;communication&#x2F;&lt;&#x2F;p&gt;
+&lt;p&gt;We will do some more posts on social media soon, which can also be re-shared:&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;LinkedIn:
+https:&#x2F;&#x2F;www.linkedin.com&#x2F;company&#x2F;coderefinery-research-software-development&#x2F;&lt;&#x2F;li&gt;
+&lt;li&gt;X: https:&#x2F;&#x2F;twitter.com&#x2F;coderefine&lt;&#x2F;li&gt;
+&lt;li&gt;Mastodon: https:&#x2F;&#x2F;fosstodon.org&#x2F;@coderefinery&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;p&gt;We also did some updates on our website, such as adding a short CodeRefinery
+slide-set and some info about our goodies.
+Check out the news section (https:&#x2F;&#x2F;coderefinery.org&#x2F;#news) to find out more;
+also about other upcoming courses that we are involved in.&lt;&#x2F;p&gt;
 </content>
         
     </entry>
@@ -2526,6 +2822,66 @@ to create&#x2F;update the CFF -- and we make no specific recommendation either w
 &lt;&#x2F;ul&gt;
 &lt;&#x2F;li&gt;
 &lt;&#x2F;ul&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>CodeRefinery short update newsletter June 2024</title>
+        <published>2024-06-19T00:00:00+00:00</published>
+        <updated>2024-06-19T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Unknown
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://coderefinery.org/blog/2406-newsletter/"/>
+        <id>https://coderefinery.org/blog/2406-newsletter/</id>
+        
+        <content type="html" xml:base="https://coderefinery.org/blog/2406-newsletter/">&lt;p&gt;Hei, hej, moi, and hi!&lt;&#x2F;p&gt;
+&lt;p&gt;We have been quiet for a while, but this does not mean that there is nothing
+happening. We have a bunch of announcements that we would like to share with
+you:&lt;&#x2F;p&gt;
+&lt;h1 id=&quot;coderefinery-train-the-trainer-workshop-4-sessions-every-tuesday-between&quot;&gt;CodeRefinery train the trainer workshop, 4 sessions, every Tuesday between&lt;&#x2F;h1&gt;
+&lt;p&gt;August 13 and September 3, 2024&lt;&#x2F;p&gt;
+&lt;p&gt;Do you teach the use of computers and computational tools? Are you curious
+about scaling your training and learn about tested and proven practices from
+CodeRefinery workshops and other trainers? Join us for the CodeRefinery train
+the trainer workshop: four self-contained sessions on tools and techniques
+for computational training offer a great chance to enhance your teaching
+skills and learn about new tools and practices:
+https:&#x2F;&#x2F;coderefinery.github.io&#x2F;train-the-trainer&#x2F;&lt;&#x2F;p&gt;
+&lt;h1 id=&quot;coderefinery-workshop-september-10-12-17-19-2024&quot;&gt;CodeRefinery workshop - September 10-12 &amp;amp; 17-19, 2024&lt;&#x2F;h1&gt;
+&lt;p&gt;Are you writing code and managing data for your research? Do you feel like
+wasting too much time on manual work? Do you struggle to understand and reuse
+older code? Join the CodeRefinery workshop, for free and online.&lt;&#x2F;p&gt;
+&lt;p&gt;The workshop covers good coding practices, reproducible research principles,
+and using Git for collaboration. It offers breakout room exercises with team
+leaders, and you can register as a team or volunteer as a team leader. But
+you can also follow on your own if you prefer. In-person exercise sessions
+are available in some locations. Registration will open soon and we will send
+a short update when the registration page is ready.&lt;&#x2F;p&gt;
+&lt;h1 id=&quot;ambassador-program&quot;&gt;Ambassador program&lt;&#x2F;h1&gt;
+&lt;p&gt;We started a CodeRefinery ambassador program! Do you like what we do and
+would like to help spread the word to your community?
+-&amp;gt; Become an ambassador!&lt;&#x2F;p&gt;
+&lt;p&gt;We will provide materials for you to include in your talks, posters, and
+training sessions at events (you may anyway be attending). You can also get
+CodeRefinery goodies to distribute at events.&lt;&#x2F;p&gt;
+&lt;p&gt;We can also support you to start your own local community of CodeRefinery
+enthusiasts or other activities.&lt;&#x2F;p&gt;
+&lt;p&gt;Let us know if you want to be an ambassador and&#x2F;or have any questions by
+signing up for our ambassador email list
+(https:&#x2F;&#x2F;postit.csc.fi&#x2F;sympa&#x2F;subscribe&#x2F;coderefinery-ambassadors&#x2F;) or chat
+with us in our Zulip chat (#coderefinery &amp;gt; CodeRefinery Ambassador).&lt;&#x2F;p&gt;
+&lt;p&gt;We will get back after summer with even more news and possibilities to get
+involved.&lt;&#x2F;p&gt;
+&lt;p&gt;If you have any questions, suggestions, ideas or concerns, please do not
+hesitate to contact us at support@coderefinery.org.
+Have a wonderful summer and hope to see many of you around!&lt;&#x2F;p&gt;
 </content>
         
     </entry>
