@@ -26,6 +26,18 @@ please check out our [short slideset](https://cicero.xyz/v3/remark/0.14.0/github
 and find the source in `markdown` and LibreOffice Impress `odp` format in our 
 [presentation repository](https://github.com/coderefinery/presentations) (named `2024-CodeRefinery-basic.*`).
 
+The sources for most of our presentations can be found in our [presentations GitHub repository](https://github.com/coderefinery/presentations).
+
+## 2026
+
+- The CodeRefinery workshop - supporting reproducibility in coding and research data management . Jitka Stilund Hansen (2026). National reproducibility & research data event: What matters for researchers and research support?, DTU Library, Technical University of Denmark. Zenodo <https://doi.org/10.5281/zenodo.20593403>
+- CodeRefinery- teaching "good enough" research software engineering skills. Tasdighi, B., Wittke, S., Darst, R., Decristoforo, G., & Myneni, H. (2026). Zenodo. <https://doi.org/10.5281/zenodo.20427903>
+-  From Quick Script to Reproducible Workflow: Small Research Software Engineering Habits, Big Impact. Wittke, S., & Pöhner, I. (2026, February 17).Zenodo. <https://doi.org/10.5281/zenodo.18672668>
+- Collaborative Teaching of Research Software Skills - Lessons from CodeRefinery for Higher Education. Hemanadhan Myneni (2026). Menntavika, Iceland
+- Bring your own classroom to a CodeRefinery workshop. Samantha Wittke (2026). ELIXIR training coordinators meeting
+- Teaching Together at Scale: Lessons from the CodeRefinery Training Network. Samantha Wittke (2026). International Research Software Conference 2026, Sheffield, UK 
+- Making training materials FAIR - the CodeRefinery way. Samantha Wittke (2026). ELIXIR FAIR Training working group
+
 ## 2025
 
 - CodeRefinery: Where Research Software Engineers can begin and grow at Nordic-RSE conference. Samantha Wittke (2025, May 20).  Zenodo. <https://doi.org/10.5281/zenodo.15470651>
