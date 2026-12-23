@@ -13,7 +13,7 @@ navigation:
   - name: Workshops/events
     target: /workshops/
     items:
-      - name: Upcoming and recent
+      - name: Upcoming
         target: /workshops/upcoming/
       - name: Past
         target: /workshops/past/
