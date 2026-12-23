@@ -1,4 +1,8 @@
 events:
+  - name: CodeRefinery train the trainer workshop (online)
+    website: https://coderefinery.github.io/train-the-trainer/
+    start_date: "2024-08-13"
+    end_date: "2024-09-03"
   - name: Online (with FocusCoE)
     website: https://coderefinery.github.io/2020-11-02-instructor-training/
     start_date: "2020-11-02"

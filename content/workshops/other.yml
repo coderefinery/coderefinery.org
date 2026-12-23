@@ -1,4 +1,31 @@
 events:
+  - name: 'BioNT: NumPy and Pandas fundamentals for handling biological datasets'
+    start_date: "2025-05-27"
+    end_date: "2025-05-28"
+  - name: Python for Scientific Computing (online)
+    website: https://www.aalto.fi/en/events/python-for-scientific-computing-5-7november2024
+    start_date: "2024-11-05"
+    end_date: "2024-11-07"
+  - name: Build Systems Course and Hackathon (online)
+    website: https://github.com/PDC-support/build-systems-course
+    start_date: "2024-10-08"
+    end_date: "2024-10-11"
+  - name: Mini-workshop at the European Light Field Imaging Workshop 2024
+    website: https://coderefinery.github.io/mini-workshop/
+    start_date: "2024-06-25"
+    end_date: "2024-06-27"
+  - name: Tuesday Tools & Techniques for High Performance Computing (online)
+    website: https://scicomp.aalto.fi/training/scip/ttt4hpc-2024/
+    start_date: "2024-04-16"
+    end_date: "2024-05-14"
+  - name: Python for Scientific Computing (online)
+    website: https://scicomp.aalto.fi/training/scip/python-for-scicomp-2023/
+    start_date: "2023-11-07"
+    end_date: "2023-11-10"
+  - name: Python for Scientific Computing (online)
+    website: https://scicomp.aalto.fi/training/scip/python-for-scicomp-2022/
+    start_date: "2022-11-22"
+    end_date: "2022-11-25"
   - name: 'CarpentryCon 2022: Online teaching strategies from CodeRefinery'
     website: https://hackmd.io/@coderefinery/carpentrycon-2022-attendee
     start_date: "2022-08-03"
