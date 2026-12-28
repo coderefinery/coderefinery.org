@@ -1,4 +1,12 @@
 events:
+  - name: Python for Scientific Computing (online)
+    website: https://scicomp.aalto.fi/training/scip/python-for-scicomp-2026/
+    start_date: "2026-11-24"
+    end_date: "2026-11-26"
+  - name: Python for Scientific Computing (online)
+    website: https://scicomp.aalto.fi/training/scip/python-for-scicomp-2025/
+    start_date: "2025-11-25"
+    end_date: "2025-11-27"
   - name: 'BioNT: NumPy and Pandas fundamentals for handling biological datasets'
     start_date: "2025-05-27"
     end_date: "2025-05-28"
