@@ -11,8 +11,7 @@
 - Get updates by signing up to our [Newsletter](/about/newsletter/)
 
 
-## Recent workshops
+## Past workshops
 
-- [CodeRefinery tools workshop (online)](https://coderefinery.github.io/2026-09-22-workshop/) - September 22-24 and 29 - October 1, 2026 (compact format)
-- [CodeRefinery tools workshop (online)](https://coderefinery.github.io/2026-03-17-workshop/) - March 17-19 and 24-26 2026 (compact format)
-
+All past workshops and events are listed on the
+[past workshops and events](@/workshops/past.md) page.
