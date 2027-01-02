@@ -1,7 +1,7 @@
 +++
 title = "Upcoming and recent workshops and events"
 description = "Upcoming CodeRefinery workshops and other related events."
-date = 2026-12-07
+date = 2026-12-28
 +++
 
 ## Upcoming CodeRefinery workshops
@@ -9,6 +9,7 @@ date = 2026-12-07
 <!-- If you edit this section, also update the date on top of this page. This
 is important for RSS feed. -->
 
+- At the University of Oslo Digital Scholarship Days 2027 event CodeRefinery will hold a lessons on [Open source software licensing in AI assisted coding](https://www.ub.uio.no/english/courses-guidance/courses/dsdays/2027/open-source-software-licensing-in-ai-assisted-coding.html) on  Jan. 7, 2027. 
 - The next CodeRefinery Tools Workshop will take place on March 9-11 and 16-18, 2027. Registration is now open. Find out more on the [event page](https://coderefinery.github.io/2027-03-09-workshop/).
 
 Don't want you to miss a workshop or event? The best
