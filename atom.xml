@@ -98,6 +98,20 @@ is important for RSS feed. --&gt;
 &lt;p&gt;Don&#x27;t want you to miss a workshop or event? The best
 way to stay informed is to join &lt;a href=&quot;https:&#x2F;&#x2F;coderefinery.org&#x2F;about&#x2F;newsletter&#x2F;&quot;&gt;our newsletter&lt;&#x2F;a&gt;
 You can also subscribe to our &lt;a href=&quot;&#x2F;atom.xml&quot;&gt;RSS feed&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;partner-event-calendars&quot;&gt;Partner event calendars&lt;&#x2F;h2&gt;
+&lt;p&gt;You can find various events around Scientific Computing and more from our partners event calendars.
+Note that not all events may free of charge or open for everyone.&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;www.aalto.fi&#x2F;en&#x2F;events#&#x2F;&quot;&gt;Aalto University&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;csc.fi&#x2F;en&#x2F;trainings&#x2F;training-calendar&#x2F;&quot;&gt;CSC - IT Center for Science, Finland&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;enccs.se&#x2F;events&quot;&gt;ENCCS, Sweden&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;www.sigma2.no&#x2F;training-and-events&quot;&gt;NRIS&#x2F;Sigma2,Norway&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;www.pdc.kth.se&#x2F;training&quot;&gt;PDC, Sweden&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;tapahtumat.helsinki.fi&#x2F;en-FI&quot;&gt;University of Helsinki, Finland&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;english.hi.is&#x2F;events&quot;&gt;University of Iceland&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;www.ub.uio.no&#x2F;english&#x2F;libraries&#x2F;dsc&#x2F;training&#x2F;&quot;&gt;University of Oslo, Digital Scholarship Center, Norway&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;docs.uppmax.uu.se&#x2F;courses_workshops&#x2F;courses_workshops&#x2F;&quot;&gt;UPPMAX, Sweden&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
 &lt;h2 id=&quot;previous-workshops-and-events&quot;&gt;Previous workshops and events&lt;&#x2F;h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;coderefinery.github.io&#x2F;2026-09-22-workshop&#x2F;&quot;&gt;CodeRefinery tools workshop (online)&lt;&#x2F;a&gt; - September 22-24 and 29 - October 1, 2026 (compact format)&lt;&#x2F;li&gt;
