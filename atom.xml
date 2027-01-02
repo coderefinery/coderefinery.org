@@ -5,8 +5,72 @@
     <link rel="self" type="application/atom+xml" href="https://coderefinery.org/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://coderefinery.org"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
-    <updated>2026-12-16T00:00:00+00:00</updated>
+    <updated>2026-12-28T00:00:00+00:00</updated>
     <id>https://coderefinery.org/atom.xml</id>
+    <entry xml:lang="en">
+        <title>Upcoming and recent workshops and events</title>
+        <published>2026-12-28T00:00:00+00:00</published>
+        <updated>2026-12-28T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Unknown
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://coderefinery.org/workshops/upcoming/"/>
+        <id>https://coderefinery.org/workshops/upcoming/</id>
+        
+        <content type="html" xml:base="https://coderefinery.org/workshops/upcoming/">&lt;h2 id=&quot;upcoming-coderefinery-workshops&quot;&gt;Upcoming CodeRefinery workshops&lt;&#x2F;h2&gt;
+&lt;!-- If you edit this section, also update the date on top of this page. This
+is important for RSS feed. --&gt;
+&lt;ul&gt;
+&lt;li&gt;At the University of Oslo Digital Scholarship Days 2027 event CodeRefinery will hold a lessons on &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;www.ub.uio.no&#x2F;english&#x2F;courses-guidance&#x2F;courses&#x2F;dsdays&#x2F;2027&#x2F;open-source-software-licensing-in-ai-assisted-coding.html&quot;&gt;Open source software licensing in AI assisted coding&lt;&#x2F;a&gt; on  Jan. 7, 2027.&lt;&#x2F;li&gt;
+&lt;li&gt;The next CodeRefinery Tools Workshop will take place on March 9-11 and 16-18, 2027. Registration is now open. Find out more on the &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;coderefinery.github.io&#x2F;2027-03-09-workshop&#x2F;&quot;&gt;event page&lt;&#x2F;a&gt;.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;p&gt;Don&#x27;t want you to miss a workshop or event? The best
+way to stay informed is to join &lt;a href=&quot;https:&#x2F;&#x2F;coderefinery.org&#x2F;about&#x2F;newsletter&#x2F;&quot;&gt;our newsletter&lt;&#x2F;a&gt;
+You can also subscribe to our &lt;a href=&quot;&#x2F;atom.xml&quot;&gt;RSS feed&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;partner-event-calendars&quot;&gt;Partner event calendars&lt;&#x2F;h2&gt;
+&lt;p&gt;You can find various events around Scientific Computing and more from our partners event calendars.
+Note that not all events may free of charge or open for everyone.&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;www.aalto.fi&#x2F;en&#x2F;events#&#x2F;&quot;&gt;Aalto University&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;csc.fi&#x2F;en&#x2F;trainings&#x2F;training-calendar&#x2F;&quot;&gt;CSC - IT Center for Science, Finland&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;enccs.se&#x2F;events&quot;&gt;ENCCS, Sweden&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;www.sigma2.no&#x2F;training-and-events&quot;&gt;NRIS&#x2F;Sigma2,Norway&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;www.pdc.kth.se&#x2F;training&quot;&gt;PDC, Sweden&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;tapahtumat.helsinki.fi&#x2F;en-FI&quot;&gt;University of Helsinki, Finland&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;english.hi.is&#x2F;events&quot;&gt;University of Iceland&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;www.ub.uio.no&#x2F;english&#x2F;libraries&#x2F;dsc&#x2F;training&#x2F;&quot;&gt;University of Oslo, Digital Scholarship Center, Norway&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;docs.uppmax.uu.se&#x2F;courses_workshops&#x2F;courses_workshops&#x2F;&quot;&gt;UPPMAX, Sweden&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;h2 id=&quot;previous-workshops-and-events&quot;&gt;Previous workshops and events&lt;&#x2F;h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;coderefinery.github.io&#x2F;2026-09-22-workshop&#x2F;&quot;&gt;CodeRefinery tools workshop (online)&lt;&#x2F;a&gt; - September 22-24 and 29 - October 1, 2026 (compact format)&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;coderefinery.github.io&#x2F;2026-03-17-workshop&#x2F;&quot;&gt;CodeRefinery tools workshop (online)&lt;&#x2F;a&gt; - March 17-19 and 24-26 2026 (compact format)&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;coderefinery.github.io&#x2F;2025-09-09-workshop&#x2F;&quot;&gt;CodeRefinery tools workshop (online)&lt;&#x2F;a&gt; - September 9-11 2025 + 6 following Wednesdays (long format)&lt;&#x2F;li&gt;
+&lt;li&gt;BioNT- NumPy and Pandas fundamentals for handling biological datasets (May 27-28, 2025)&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;coderefinery.github.io&#x2F;2025-03-25-workshop&#x2F;&quot;&gt;CodeRefinery tools workshop (online)&lt;&#x2F;a&gt; (Mar 25-27 &amp;amp; Apr 1-3, 2025)&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;www.aalto.fi&#x2F;en&#x2F;events&#x2F;python-for-scientific-computing-5-7november2024&quot;&gt;Python for Scientific Computing (online)&lt;&#x2F;a&gt; (Nov 5-7, 2024)&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;github.com&#x2F;PDC-support&#x2F;build-systems-course&quot;&gt;Build Systems Course and Hackathon (online)&lt;&#x2F;a&gt; (Oct 8-11, 2024)&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;coderefinery.github.io&#x2F;2024-09-10-workshop&#x2F;&quot;&gt;CodeRefinery tools workshop (online)&lt;&#x2F;a&gt; (Sep 10-12 &amp;amp; 17-19, 2024)&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;coderefinery.github.io&#x2F;train-the-trainer&#x2F;&quot;&gt;CodeRefinery train the trainer workshop (online)&lt;&#x2F;a&gt;
+(four Tuesdays between Aug 13 and Sep 3).&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;coderefinery.github.io&#x2F;2024-08-27-gothenburg&#x2F;&quot;&gt;CodeRefinery tools workshop (Gothenburg)&lt;&#x2F;a&gt; (Aug 27-29, 2024)&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;coderefinery.github.io&#x2F;mini-workshop&#x2F;&quot;&gt;Mini-workshop&lt;&#x2F;a&gt; at the European Light Field Imaging Workshop 2024 (Jun 25-27, 2024)&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;scicomp.aalto.fi&#x2F;training&#x2F;scip&#x2F;ttt4hpc-2024&#x2F;&quot;&gt;Tuesday Tools &amp;amp; Techniques for High Performance Computing (online)&lt;&#x2F;a&gt; (Mar and Apr, 2024)&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;coderefinery.github.io&#x2F;2024-03-12-workshop&#x2F;&quot;&gt;CodeRefinery tools workshop (online)&lt;&#x2F;a&gt; (Mar 12-14 &amp;amp; 19-21, 2024)&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;scicomp.aalto.fi&#x2F;training&#x2F;scip&#x2F;python-for-scicomp-2023&#x2F;&quot;&gt;Python for Scientific Computing (online)&lt;&#x2F;a&gt; (Nov 7-10, 2023)&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;coderefinery.github.io&#x2F;2023-09-19-workshop&#x2F;&quot;&gt;CodeRefinery tools workshop, Sep 19-21 and 26-28, 2023&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;scicomp.aalto.fi&#x2F;training&#x2F;scip&#x2F;python-for-scicomp-2022&#x2F;&quot;&gt;Python for Scientific Computing (online)&lt;&#x2F;a&gt; (Nov 22-25, 2022)&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a href=&quot;https:&#x2F;&#x2F;coderefinery.org&#x2F;workshops&#x2F;past&#x2F;&quot;&gt;All our past workshops and events&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+</content>
+        
+    </entry>
     <entry xml:lang="en">
         <title>CodeRefinery newsletter - December 2026</title>
         <published>2026-12-16T00:00:00+00:00</published>
@@ -70,69 +134,6 @@ How can existing training materials become easier to find, access, reuse, and ad
 &lt;hr &#x2F;&gt;
 &lt;p&gt;You are receiving this e-mail because you have signed up to the CodeRefinery newsletter, are a CodeRefinery team member or part of the ambassador mailing list.
 To unsubscribe from the newsletter, please visit https:&#x2F;&#x2F;postit.csc.fi&#x2F;sympa&#x2F;signoff&#x2F;coderefinery or contact me at support@coderefinery.org.&lt;&#x2F;p&gt;
-</content>
-        
-    </entry>
-    <entry xml:lang="en">
-        <title>Upcoming and recent workshops and events</title>
-        <published>2026-12-07T00:00:00+00:00</published>
-        <updated>2026-12-07T00:00:00+00:00</updated>
-        
-        <author>
-          <name>
-            
-              Unknown
-            
-          </name>
-        </author>
-        
-        <link rel="alternate" type="text/html" href="https://coderefinery.org/workshops/upcoming/"/>
-        <id>https://coderefinery.org/workshops/upcoming/</id>
-        
-        <content type="html" xml:base="https://coderefinery.org/workshops/upcoming/">&lt;h2 id=&quot;upcoming-coderefinery-workshops&quot;&gt;Upcoming CodeRefinery workshops&lt;&#x2F;h2&gt;
-&lt;!-- If you edit this section, also update the date on top of this page. This
-is important for RSS feed. --&gt;
-&lt;ul&gt;
-&lt;li&gt;The next CodeRefinery Tools Workshop will take place on March 9-11 and 16-18, 2027. Registration is now open. Find out more on the &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;coderefinery.github.io&#x2F;2027-03-09-workshop&#x2F;&quot;&gt;event page&lt;&#x2F;a&gt;.&lt;&#x2F;li&gt;
-&lt;&#x2F;ul&gt;
-&lt;p&gt;Don&#x27;t want you to miss a workshop or event? The best
-way to stay informed is to join &lt;a href=&quot;https:&#x2F;&#x2F;coderefinery.org&#x2F;about&#x2F;newsletter&#x2F;&quot;&gt;our newsletter&lt;&#x2F;a&gt;
-You can also subscribe to our &lt;a href=&quot;&#x2F;atom.xml&quot;&gt;RSS feed&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
-&lt;h2 id=&quot;partner-event-calendars&quot;&gt;Partner event calendars&lt;&#x2F;h2&gt;
-&lt;p&gt;You can find various events around Scientific Computing and more from our partners event calendars.
-Note that not all events may free of charge or open for everyone.&lt;&#x2F;p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;www.aalto.fi&#x2F;en&#x2F;events#&#x2F;&quot;&gt;Aalto University&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;csc.fi&#x2F;en&#x2F;trainings&#x2F;training-calendar&#x2F;&quot;&gt;CSC - IT Center for Science, Finland&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;enccs.se&#x2F;events&quot;&gt;ENCCS, Sweden&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;www.sigma2.no&#x2F;training-and-events&quot;&gt;NRIS&#x2F;Sigma2,Norway&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;www.pdc.kth.se&#x2F;training&quot;&gt;PDC, Sweden&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;tapahtumat.helsinki.fi&#x2F;en-FI&quot;&gt;University of Helsinki, Finland&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;english.hi.is&#x2F;events&quot;&gt;University of Iceland&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;www.ub.uio.no&#x2F;english&#x2F;libraries&#x2F;dsc&#x2F;training&#x2F;&quot;&gt;University of Oslo, Digital Scholarship Center, Norway&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;docs.uppmax.uu.se&#x2F;courses_workshops&#x2F;courses_workshops&#x2F;&quot;&gt;UPPMAX, Sweden&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
-&lt;&#x2F;ul&gt;
-&lt;h2 id=&quot;previous-workshops-and-events&quot;&gt;Previous workshops and events&lt;&#x2F;h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;coderefinery.github.io&#x2F;2026-09-22-workshop&#x2F;&quot;&gt;CodeRefinery tools workshop (online)&lt;&#x2F;a&gt; - September 22-24 and 29 - October 1, 2026 (compact format)&lt;&#x2F;li&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;coderefinery.github.io&#x2F;2026-03-17-workshop&#x2F;&quot;&gt;CodeRefinery tools workshop (online)&lt;&#x2F;a&gt; - March 17-19 and 24-26 2026 (compact format)&lt;&#x2F;li&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;coderefinery.github.io&#x2F;2025-09-09-workshop&#x2F;&quot;&gt;CodeRefinery tools workshop (online)&lt;&#x2F;a&gt; - September 9-11 2025 + 6 following Wednesdays (long format)&lt;&#x2F;li&gt;
-&lt;li&gt;BioNT- NumPy and Pandas fundamentals for handling biological datasets (May 27-28, 2025)&lt;&#x2F;li&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;coderefinery.github.io&#x2F;2025-03-25-workshop&#x2F;&quot;&gt;CodeRefinery tools workshop (online)&lt;&#x2F;a&gt; (Mar 25-27 &amp;amp; Apr 1-3, 2025)&lt;&#x2F;li&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;www.aalto.fi&#x2F;en&#x2F;events&#x2F;python-for-scientific-computing-5-7november2024&quot;&gt;Python for Scientific Computing (online)&lt;&#x2F;a&gt; (Nov 5-7, 2024)&lt;&#x2F;li&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;github.com&#x2F;PDC-support&#x2F;build-systems-course&quot;&gt;Build Systems Course and Hackathon (online)&lt;&#x2F;a&gt; (Oct 8-11, 2024)&lt;&#x2F;li&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;coderefinery.github.io&#x2F;2024-09-10-workshop&#x2F;&quot;&gt;CodeRefinery tools workshop (online)&lt;&#x2F;a&gt; (Sep 10-12 &amp;amp; 17-19, 2024)&lt;&#x2F;li&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;coderefinery.github.io&#x2F;train-the-trainer&#x2F;&quot;&gt;CodeRefinery train the trainer workshop (online)&lt;&#x2F;a&gt;
-(four Tuesdays between Aug 13 and Sep 3).&lt;&#x2F;li&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;coderefinery.github.io&#x2F;2024-08-27-gothenburg&#x2F;&quot;&gt;CodeRefinery tools workshop (Gothenburg)&lt;&#x2F;a&gt; (Aug 27-29, 2024)&lt;&#x2F;li&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;coderefinery.github.io&#x2F;mini-workshop&#x2F;&quot;&gt;Mini-workshop&lt;&#x2F;a&gt; at the European Light Field Imaging Workshop 2024 (Jun 25-27, 2024)&lt;&#x2F;li&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;scicomp.aalto.fi&#x2F;training&#x2F;scip&#x2F;ttt4hpc-2024&#x2F;&quot;&gt;Tuesday Tools &amp;amp; Techniques for High Performance Computing (online)&lt;&#x2F;a&gt; (Mar and Apr, 2024)&lt;&#x2F;li&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;coderefinery.github.io&#x2F;2024-03-12-workshop&#x2F;&quot;&gt;CodeRefinery tools workshop (online)&lt;&#x2F;a&gt; (Mar 12-14 &amp;amp; 19-21, 2024)&lt;&#x2F;li&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;scicomp.aalto.fi&#x2F;training&#x2F;scip&#x2F;python-for-scicomp-2023&#x2F;&quot;&gt;Python for Scientific Computing (online)&lt;&#x2F;a&gt; (Nov 7-10, 2023)&lt;&#x2F;li&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;coderefinery.github.io&#x2F;2023-09-19-workshop&#x2F;&quot;&gt;CodeRefinery tools workshop, Sep 19-21 and 26-28, 2023&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;scicomp.aalto.fi&#x2F;training&#x2F;scip&#x2F;python-for-scicomp-2022&#x2F;&quot;&gt;Python for Scientific Computing (online)&lt;&#x2F;a&gt; (Nov 22-25, 2022)&lt;&#x2F;li&gt;
-&lt;li&gt;&lt;a href=&quot;https:&#x2F;&#x2F;coderefinery.org&#x2F;workshops&#x2F;past&#x2F;&quot;&gt;All our past workshops and events&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
-&lt;&#x2F;ul&gt;
 </content>
         
     </entry>
