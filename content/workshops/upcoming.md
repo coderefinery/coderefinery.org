@@ -15,6 +15,21 @@ Don't want you to miss a workshop or event? The best
 way to stay informed is to join [our newsletter](@/about/newsletter.md)
 You can also subscribe to our [RSS feed](/atom.xml).
 
+## Partner event calendars
+
+You can find various events around Scientific Computing and more from our partners event calendars. 
+Note that not all events may free of charge or open for everyone.
+
+- [Aalto University](https://www.aalto.fi/en/events#/)
+- [CSC - IT Center for Science, Finland](https://csc.fi/en/trainings/training-calendar/)
+- [ENCCS, Sweden](https://enccs.se/events)
+- [NRIS/Sigma2,Norway](https://www.sigma2.no/training-and-events)
+- [PDC, Sweden](https://www.pdc.kth.se/training)
+- [University of Helsinki, Finland](https://tapahtumat.helsinki.fi/en-FI)
+- [University of Iceland](https://english.hi.is/events)
+- [University of Oslo, Digital Scholarship Center, Norway](https://www.ub.uio.no/english/libraries/dsc/training/)
+- [UPPMAX, Sweden](https://docs.uppmax.uu.se/courses_workshops/courses_workshops/)
+
 
 ## Previous workshops and events
 
